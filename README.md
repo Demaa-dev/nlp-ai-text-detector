@@ -1,6 +1,5 @@
 # AI-Generated Text Detection (NLP Mini Project)
 
-> **Can a machine tell if a text was written by a human or an AI?** This project answers that question with **98.9%+ accuracy** using two completely different approaches — and lets you test it yourself in a live web app.
 
 ---
 
